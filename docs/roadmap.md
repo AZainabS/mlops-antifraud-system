@@ -3,10 +3,10 @@
 | Этап | Срок | Результат |
 |---|---|---|
 | [1. Аудит](https://github.com/AZainabS/mlops-antifraud-system/issues/1) | Недели 1–2 | Согласованные требования |
-| [2. Data Pipeline](../tasks/task_02.md) | Недели 3–6 | Воспроизводимая подготовка данных |
-| [3. MVP](../tasks/task_03.md) | Недели 7–12 | Отчёт о качестве и Go/No-Go |
-| [4. Интеграция](../tasks/task_04.md) | Недели 13–18 | Тестовый сервис |
-| [5. Запуск](../tasks/task_05.md) | Недели 19–26 | Пилот и промышленный запуск при выполнении критериев |
+| [2. Data Pipeline](https://github.com/AZainabS/mlops-antifraud-system/issues/2) | Недели 3–6 | Воспроизводимая подготовка данных |
+| [3. MVP](https://github.com/AZainabS/mlops-antifraud-system/issues/3) | Недели 7–12 | Отчёт о качестве и Go/No-Go |
+| [4. Интеграция](https://github.com/AZainabS/mlops-antifraud-system/issues/4) | Недели 13–18 | Тестовый сервис |
+| [5. Запуск](https://github.com/AZainabS/mlops-antifraud-system/issues/5) | Недели 19–26 | Пилот и промышленный запуск при выполнении критериев |
 
 ```mermaid
 gantt
